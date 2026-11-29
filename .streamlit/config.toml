@@ -1,0 +1,4 @@
+[server]
+# 1024 Mo = 1 Go. Streamlit applique cette limite avant le code Python :
+# la garder alignée avec MAX_UPLOAD_MB dans compression/config.py.
+maxUploadSize = 1024

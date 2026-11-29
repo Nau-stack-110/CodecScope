@@ -1,0 +1,16 @@
+# Cœur de l'application
+streamlit>=1.30
+numpy>=1.24
+Pillow>=10.0
+
+# Métriques SSIM / corrélation audio
+scipy>=1.10
+scikit-image>=0.20
+
+# Codecs sans perte optionnels (dégradation gracieuse si absents)
+brotli>=1.0
+lz4>=4.0
+py7zr>=0.20
+
+# Outils système pour l'audio/vidéo : ffmpeg et ffprobe (requis), 7z (facultatif).
+# Commandes d'installation par système dans README.md — section Démarrage rapide.
