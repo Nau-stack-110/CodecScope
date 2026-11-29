@@ -142,7 +142,7 @@ Galerie des **meilleurs pipelines** obtenus sur les fichiers testés. Chaque cap
 
 <div align="center">
   <img src="docs/screenshots/image_jpg_large_best.png" width="760" alt="Meilleur pipeline sur un JPEG volumineux">
-  <p><em>JPEG volumineux — 905 × 760 : vue pleine largeur pour lire le tableau des métriques sans réduire le texte.</em></p>
+  <p><em>JPEG volumineux — 905 × 760 : vue pleine largeur pour lire le tableau des métriques.</em></p>
 </div>
 
 ### Vidéos
@@ -259,6 +259,8 @@ Le CSV contient temps, pic RSS, nombre de résultats, meilleur pipeline, réduct
 ---
 
 <div align="center">
+
+Si ce projet vous aide à comprendre la compression, une étoile aide d’autres personnes à le découvrir.
 
 Construit pour expérimenter, mesurer et expliquer la compression — pas seulement pour afficher un pourcentage.
 
