@@ -138,24 +138,24 @@ Galerie des **meilleurs pipelines** obtenus sur les fichiers testés. Chaque cap
 
 | <img src="docs/screenshots/image_tif_best.png" width="620" alt="Meilleur pipeline sur l’image TIFF"> | <img src="docs/screenshots/image_jpg_best.png" width="560" alt="Meilleur pipeline sur l’image JPEG"> |
 |---|---|
-| <p><b>TIFF — 1366 × 768</b><br><em>Comparateur : pipeline retenu, gain et SSIM pour l’image `.tif`.</em></p> | <p><b>JPEG — 1206 × 747</b><br><em>Comparateur : pipeline retenu, gain et SSIM pour l’image `.jpg`.</em></p> |
+| <p><b>TIFF — 1024 × 1024</b><br><em>Comparateur : pipeline retenu, gain et SSIM pour l’image `.tif`.</em></p> | <p><b>JPEG — 4000 × 3000</b><br><em>Comparateur : pipeline retenu, gain et SSIM pour l’image `.jpg`.</em></p> |
 
 <div align="center">
   <img src="docs/screenshots/image_jpg_large_best.png" width="760" alt="Meilleur pipeline sur un JPEG volumineux">
-  <p><em>JPEG volumineux — 905 × 760 : vue pleine largeur pour lire le tableau des métriques.</em></p>
+  <p><em>JPEG volumineux — 6600 × 8800 : vue pleine largeur pour lire le tableau des métriques.</em></p>
 </div>
 
 ### Vidéos
 
 | <img src="docs/screenshots/video_mp4_small_best.png" width="620" alt="Meilleur pipeline sur une vidéo MP4 légère"> | <img src="docs/screenshots/video_mp4_large_best.png" width="620" alt="Meilleur pipeline sur une vidéo MP4 volumineuse"> |
 |---|---|
-| <p><b>MP4 &lt; 10 Mo — 1366 × 768</b><br><em>Comparateur : réduction, SSIM vidéo/audio et export.</em></p> | <p><b>MP4 &gt; 80 Mo — 1350 × 766</b><br><em>Comparateur : même lecture pour un fichier volumineux.</em></p> |
+| <p><b>MP4 &lt; 10 Mo — 720 × 1280</b><br><em>Comparateur : réduction, SSIM vidéo/audio et export.</em></p> | <p><b>MP4 &gt; 80 Mo — 1920 × 1080</b><br><em>Comparateur : même lecture pour un fichier volumineux.</em></p> |
 
 ### Audio
 
 <div align="center">
   <img src="docs/screenshots/audio_wav_best.png" width="760" alt="Meilleur pipeline sur un fichier WAV de ~29 Mo">
-  <p><em>WAV — 1366 × 768 : comparateur avec le codec retenu, le gain et le SSIM mesurés sur ~29 Mo.</em></p>
+  <p><em>WAV — comparateur avec le codec retenu, le gain et le SSIM mesurés sur ~29 Mo.</em></p>
 </div>
 
 ---
@@ -261,7 +261,5 @@ Le CSV contient temps, pic RSS, nombre de résultats, meilleur pipeline, réduct
 <div align="center">
 
 Si ce projet vous aide à comprendre la compression, une étoile aide d’autres personnes à le découvrir.
-
-Construit pour expérimenter, mesurer et expliquer la compression — pas seulement pour afficher un pourcentage.
 
 </div>
